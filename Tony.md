@@ -1,0 +1,16 @@
+# Tony Scripts
+The tony-specific scripts are divided into 2 separated script files as well as 1 documentation file. Tony.cs, Vision.cs, and AggressionDocumentation.md.
+
+## Tony.cs
+Contains:
+* Tony's movement and his patrol routes.
+* Tony's hunt mode and its changes to his speed and aggression when hunting.
+* His idle and hunt timers when he is idle or hunting.
+* A function that increases his aggression when it is called, and changes his speed and listening radius.
+
+## Vision.cs
+Contains:
+* A collider that notifies Tony when the player is in his vision (goggles active).
+
+## AggressionDocumentation.md
+Contains a more detailed explanation of how Tony's aggression values work.
