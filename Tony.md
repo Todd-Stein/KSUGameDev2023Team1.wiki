@@ -1,5 +1,5 @@
 # Tony Scripts
-The tony-specific scripts are divided into 2 separated script files as well as 1 documentation file. Tony.cs, Vision.cs, and AggressionDocumentation.md.
+The tony-specific scripts are divided into 2 separated script files as well as 1 documentation file. Tony.cs, Vision.cs, and AggressionDocumentation.md. These can be found in Assets/Scripts/Tony Scripts.
 
 ## Tony.cs
 Contains:
