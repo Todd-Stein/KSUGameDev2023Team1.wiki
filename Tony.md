@@ -7,6 +7,7 @@ Contains:
 * Tony's hunt mode and its changes to his speed and aggression when hunting.
 * His idle and hunt timers when he is idle or hunting.
 * A function that increases his aggression when it is called, and changes his speed and listening radius.
+* A boolean that is set to true when Tony is hunting.
 
 ## Vision.cs
 Contains:
