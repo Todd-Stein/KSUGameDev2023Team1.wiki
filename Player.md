@@ -5,4 +5,4 @@ The player scripts are contained in the Assets/Scripts/Player Scripts folder.
 
 ## player_controls.cs
 
-##
+## script_player.cs
