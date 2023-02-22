@@ -17,7 +17,7 @@ Contains:
 Contains a more detailed explanation of how Tony's aggression values work.
 
 ## DoorPatrolSwitch.cs
-Contains
+Contains:
 * Game Object that references Tony to change his patrol points.
 * Game Object that references the next checkpoint and sets it active when the player moves to the next room.
 * Turns itself inactive when the player moves to the next room.
